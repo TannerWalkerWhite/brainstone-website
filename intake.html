@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.classList.remove("no-js");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a quote from BrainStone. Tell us what you need and we will call you back, usually the same business day (Mon-Fri, 9am-6pm ET).">
+  <link rel="canonical" href="https://brainstonetech.com/intake">
+  <meta property="og:site_name" content="BrainStone Technology &amp; Design">
+  <meta property="og:title" content="Request a Quote | BrainStone">
+  <meta property="og:description" content="Request a quote from BrainStone. Tell us what you need and we will call you back, usually the same business day (Mon-Fri, 9am-6pm ET).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brainstonetech.com/intake">
+  <meta property="og:image" content="https://brainstonetech.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BrainStone Technology &amp; Design logo">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Request a Quote | BrainStone">
+  <meta name="twitter:description" content="Request a quote from BrainStone. Tell us what you need and we will call you back, usually the same business day (Mon-Fri, 9am-6pm ET).">
+  <meta name="twitter:image" content="https://brainstonetech.com/assets/og-image.jpg">
+  <meta name="theme-color" content="#454F5B">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/logo-180.png">
+  <link rel="preload" href="/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/redesign.css?v=20261208-4">
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <title>Request a Quote | BrainStone</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/logo-96.png" width="48" height="48" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Brain<span class="brand-stone">Stone</span></span>
+          <span class="brand-tag">Technology &amp; Design</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="/services">Services</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a class="btn btn-accent header-cta phone-cta" href="tel:+18645284483" data-cta="header-call">Call (864) 528-4483</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Request a quote</p>
+        <h1>Tell us what&#8217;s going on.</h1>
+        <p class="form-note">Rather talk? Call <a href="tel:+18645284483">(864) 528-4483</a>.</p>
+        <article class="card form-card">
+          <p class="small muted">Tell us what you need and we&#8217;ll follow up, usually the same business day. Please don&#8217;t include passwords or card numbers.</p>
+          <div id="intake-status" tabindex="-1" hidden></div>
+          <form method="post" action="/api/intake" id="intake-form" data-track-form="intake">
+            <p class="honeypot"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+            <label for="name">Your name</label>
+            <input id="name" name="name" required autocomplete="name">
+            <label for="phone">Best number to call</label>
+            <input id="phone" name="phone" type="tel" required autocomplete="tel">
+            <label for="device">What do you need help with? (Wi-Fi, website, office computers&#8230;)</label>
+            <input id="device" name="device" autocomplete="off">
+            <label for="problem">What&#8217;s going on?</label>
+            <textarea id="problem" name="problem" required></textarea>
+            <label for="callback">Best time to call you back</label>
+            <input id="callback" name="callback" autocomplete="off">
+            <label for="notes">Anything else</label>
+            <input id="notes" name="notes" autocomplete="off">
+            <input type="hidden" name="utm_source" data-utm="utm_source">
+            <input type="hidden" name="utm_medium" data-utm="utm_medium">
+            <input type="hidden" name="utm_campaign" data-utm="utm_campaign">
+            <input type="hidden" name="utm_term" data-utm="utm_term">
+            <input type="hidden" name="utm_content" data-utm="utm_content">
+            <input type="hidden" name="landing_page" data-utm="landing_page">
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAAGbmLcSpuAJzmbTs" style="margin-top:1.25rem;"></div>
+            <button class="btn btn-accent btn-lg" type="submit" style="width:100%;margin-top:1.25rem;">Send</button>
+          </form>
+          <p class="small muted" style="margin-top:1rem;">Please don&#8217;t include passwords or card numbers. In an emergency, call 9-1-1.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/logo-96.png" width="56" height="56" alt="">
+          <div>
+            <strong style="display:block;margin-bottom:0.35rem;">BrainStone Technology &amp; Design</strong>
+            <p class="mb-0 small">Websites, office tech and Google visibility for small businesses across the Upstate, plus home IT help. Based in Belton, SC. We aim to reply the same business day, Mon&#8211;Fri 9am&#8211;6pm ET.</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-h">Services</h2>
+          <ul>
+            <li><a href="/services#websites">Websites</a></li>
+            <li><a href="/services#google">Google visibility</a></li>
+            <li><a href="/services#it">IT audits and care</a></li>
+            <li><a href="/free-website-report">Free website report</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-h">Company</h2>
+          <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/how-it-works">How we work</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/intake">Request a quote</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-h">Reach us</h2>
+          <ul>
+            <li><a href="tel:+18645284483">(864) 528-4483</a></li>
+            <li><a href="mailto:hello@brainstonetech.com">hello@brainstonetech.com</a></li>
+            <li><a href="/assets/brainstone.vcf" download>Save contact card</a></li>
+            <li>Belton, SC &middot; the Upstate</li>
+            <li>Same business day reply, Mon&#8211;Fri 9am&#8211;6pm ET</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 BrainStone Technology &amp; Design &middot; Belton, SC</p>
+        <p class="mb-0"><a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <button type="button" class="link-button" data-consent-open>Cookie settings</button></p>
+      </div>
+    </div>
+  </footer>
+  <div class="mobile-call"><a class="phone-cta" href="tel:+18645284483" data-cta="mobile-bar-call">Call (864) 528-4483</a></div>
+  <script src="/js/tracking-config.js" defer></script>
+  <script src="/js/tracking.js" defer></script>
+  <script src="/js/site.js" defer></script>
+  <script src="/js/intake.js" defer></script>
+  <script type="module" src="/js/chat/bubble.js"></script>
+</body>
+</html>
