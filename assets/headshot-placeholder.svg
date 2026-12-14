@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" role="img" aria-label="Headshot placeholder for Tanner White">
+  <rect width="640" height="800" fill="#e8e2d6"/>
+  <rect x="24" y="24" width="592" height="752" rx="16" fill="#f7f2e8" stroke="#002850" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="320" cy="280" r="110" fill="#c9c0b0"/>
+  <ellipse cx="320" cy="520" rx="170" ry="140" fill="#c9c0b0"/>
+  <text x="320" y="700" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="28" fill="#002850" font-weight="700">Tanner White</text>
+  <text x="320" y="740" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="18" fill="#a62d24">Headshot coming soon — swap this file</text>
+</svg>
